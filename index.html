@@ -1,57 +1,368 @@
-<!DOCTYPE HTML>
-<html>
-
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <title>Purvansh Singh</title>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-    <link rel="stylesheet" href="assets/css/main.css" />
-    <link href="https://fonts.googleapis.com/css2?family=Redressed&display=swap" rel="stylesheet">
-    <noscript>
-        <link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Purvansh Singh — AI Architect & ML Engineer</title>
+  <meta name="description" content="Portfolio of Purvansh Singh — AI Architect & ML Engineer specializing in Agentic AI, Databricks, real-time anomaly detection, and enterprise GenAI solutions." />
+  <link rel="icon" href="assets/favicon.png" />
+  <meta property="og:title" content="Purvansh Singh — AI Architect & ML Engineer" />
+  <meta property="og:description" content="Agentic AI • Databricks • Real‑time ML • RAG" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="HDR.png" />
+  <meta property="og:url" content="https://purvanshsingh.github.io" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Purvansh Singh — AI Architect & ML Engineer" />
+  <meta name="twitter:description" content="Agentic AI • Databricks • Real‑time ML • RAG" />
+  <meta name="twitter:image" content="HDR.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Purvansh Singh",
+    "jobTitle": "AI Architect & Machine Learning Engineer",
+    "url": "https://purvanshsingh.github.io",
+    "sameAs": [
+      "https://github.com/Purvanshsingh",
+      "https://www.linkedin.com/in/",
+      "https://www.kaggle.com/"
+    ]
+  }
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --ring: 255 255 255; }
+    .hero-bg { background-image: radial-gradient(80rem 30rem at 10% -10%, rgba(99,102,241,.25), transparent 60%), radial-gradient(60rem 30rem at 90% 0%, rgba(16,185,129,.25), transparent 50%); }
+    .dot-grid { background-image: radial-gradient(circle at 1px 1px, rgba(100,116,139,.25) 1px, transparent 0); background-size: 22px 22px; }
+    .glass { backdrop-filter: blur(6px); background: rgba(255,255,255,.06); }
+    .animate-gradient { background: linear-gradient(90deg, #6366f1, #22d3ee, #10b981); background-size: 300% 300%; animation: gradientShift 8s ease infinite; }
+    @keyframes gradientShift { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+    .reveal { opacity: 0; transform: translateY(14px); transition: all .7s cubic-bezier(.2,.8,.2,1); }
+    .reveal.visible { opacity: 1; transform: none; }
+    .tilt { transition: transform .08s linear; transform-style: preserve-3d; }
+    .tilt .tilt-child { transform: translateZ(24px); }
+    .glow { box-shadow: 0 0 0 0 rgba(99,102,241,.5); animation: pulseGlow 2.2s ease-out infinite; }
+    @keyframes pulseGlow { 0% {box-shadow: 0 0 0 0 rgba(99,102,241,.45);} 70% {box-shadow: 0 0 0 18px rgba(99,102,241,0);} 100% {box-shadow: 0 0 0 0 rgba(99,102,241,0);} }
+    .magnetic { position: relative; }
+    .cursor-ring { position: fixed; left:0; top:0; width:28px; height:28px; border:1px solid rgba(148,163,184,.45); border-radius:999px; pointer-events:none; transform: translate(-50%, -50%); z-index: 60; transition: transform .08s ease-out, width .2s, height .2s, border-color .2s; mix-blend-mode: difference; }
+    .cmdk-enter { outline: none; }
+    .cmdk-overlay { position: fixed; inset:0; background: rgba(2,6,23,.6); backdrop-filter: blur(4px); display:none; z-index:70; }
+    .cmdk { position: fixed; left: 50%; top: 18%; transform: translateX(-50%); width: 92%; max-width: 720px; border-radius: 1rem; border: 1px solid rgba(148,163,184,.2); background: rgba(2,6,23,.9); display:none; z-index:80; }
+  </style>
 </head>
-
-<body class="is-preload">
-    <div id="wrapper">
-        <div id="bg"></div>
-        <img src="./assets/css/images/bg.jpg" alt="" srcset="">
-
-       
-        <div id="main">
-          
-
-            <header id="header">
-                <h1>Purvansh Singh</h1>
-                <p>Machine Learning Engineer&nbsp;&bull;&nbsp; Python Developer</p>
-                <nav>
-                    <ul>
-						<li><a href="https://www.linkedin.com/in/purvanshsingh/" class="icon brands fa fa-linkedin"><span
-                                    class="label">LinkedIn</span></a></li>
-						<li><a href="https://github.com/Purvanshsingh?tab=overview&from=2021-12-01&to=2021-12-31" class="icon brands fa-github"><span
-                                    class="label">Github</span></a></li>
-						<li><a href="https://www.kaggle.com/purvanshsingh" class="fab fa-kaggle"><span
-									class="label">Kaggle</span></a></li>
-                        <li><a href="mailto:purvanshsingh@gmail.com" class="icon solid fa-envelope"><span
-                                    class="label">Email</span></a></li>
-                        <li><a href="./project.html" target="_blank" rel="noopener" class="fas fa-project-diagram"> <span
-                                    class="label">Instagram</span></a></li>
-                    </ul>
-                </nav>
-            </header>
-
-           
-
-            <footer id="footer">
-                <span class="copyright">&copy; Purvansh Singh
-            </footer>
-
+<body class="bg-slate-950 text-slate-100 antialiased">
+  <header class="sticky top-0 z-50 border-b border-slate-800/70 bg-slate-950/80 supports-backdrop-blur:bg-slate-950/60 backdrop-blur">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex h-16 items-center justify-between">
+        <a href="#home" class="text-lg font-semibold tracking-tight">PS</a>
+        <nav class="hidden gap-6 text-sm font-medium md:flex">
+          <a href="#projects" class="hover:text-indigo-300">Projects</a>
+          <a href="#experience" class="hover:text-indigo-300">Experience</a>
+          <a href="#talks" class="hover:text-indigo-300">Talks & Certs</a>
+          <a href="#contact" class="hover:text-indigo-300">Contact</a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <button id="themeToggle" aria-label="Toggle theme" class="rounded-xl border border-slate-700 px-3 py-1.5 hover:border-indigo-400/60"><span id="themeIcon">🌗</span></button>
+          <a href="https://github.com/Purvanshsingh" target="_blank" rel="noreferrer" class="rounded-xl border border-slate-700 px-3 py-1.5 hover:border-indigo-400/60">GitHub</a>
+          <a href="resume.pdf" class="rounded-xl bg-indigo-500 px-3 py-1.5 font-semibold text-white hover:bg-indigo-400 glow">Resume</a>
         </div>
+      </div>
     </div>
-    <script>
-        window.onload = function () { document.body.classList.remove('is-preload'); }
-        window.ontouchmove = function () { return false; }
-        window.onorientationchange = function () { document.body.scrollTop = 0; }
-    </script>
-</body>
+  </header>
 
+  <section id="home" class="hero-bg relative overflow-hidden">
+    <canvas id="particles" class="absolute inset-0 opacity-30"></canvas>
+    <div class="absolute inset-0 dot-grid opacity-10"></div>
+    <div class="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 py-20 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:py-28">
+      <div>
+        <h1 class="text-4xl font-bold leading-tight sm:text-5xl">Purvansh Singh</h1>
+        <p class="mt-4 max-w-prose text-lg text-slate-300">
+          <span class="font-semibold text-indigo-300">Agentic AI</span>, <span class="font-semibold text-indigo-300">Databricks</span>, real‑time anomaly detection, and enterprise‑grade <span class="font-semibold text-indigo-300">RAG</span> systems.
+          <br><span id="typewriter" class="text-slate-400"></span>
+        </p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <span class="rounded-full bg-emerald-500/15 px-3 py-1 text-sm text-emerald-300">Databricks • DLT • MLflow • UC</span>
+          <span class="rounded-full bg-indigo-500/15 px-3 py-1 text-sm text-indigo-300">Multi‑Agent Orchestration</span>
+          <span class="rounded-full bg-pink-500/15 px-3 py-1 text-sm text-pink-300">Kafka/Kinesis Streaming</span>
+          <span class="rounded-full bg-yellow-500/15 px-3 py-1 text-sm text-yellow-300">LIDAR • Geospatial</span>
+        </div>
+        <div class="mt-8 flex gap-3">
+          <a href="#projects" class="rounded-xl bg-white/10 px-4 py-2 font-semibold ring-1 ring-white/10 hover:bg-white/15">See Projects</a>
+          <a href="#contact" class="rounded-xl bg-indigo-500 px-4 py-2 font-semibold text-white hover:bg-indigo-400">Get in Touch</a>
+        </div>
+        <div class="mt-8 grid grid-cols-3 gap-4">
+          <div class="glass rounded-2xl p-4 text-center">
+            <div class="text-3xl font-bold">4+ </div>
+            <div class="text-xs text-slate-400">Years in AI/ML</div>
+          </div>
+          <div class="glass rounded-2xl p-4 text-center">
+            <div class="text-3xl font-bold">10+ </div>
+            <div class="text-xs text-slate-400">Prod Deployments</div>
+          </div>
+          <div class="glass rounded-2xl p-4 text-center">
+            <div class="text-3xl font-bold">5 </div>
+            <div class="text-xs text-slate-400">Tech Talks</div>
+          </div>
+        </div>
+      </div>
+      <div class="relative">
+        <img src="HDR.png" alt="Portrait of Purvansh Singh" class="mx-auto w-72 rounded-3xl shadow-2xl ring-1 ring-white/10" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <section class="border-y border-slate-800/70 bg-slate-900/40">
+    <div class="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+      <div class="flex flex-wrap items-center justify-center gap-6 opacity-80">
+        <img src="Kaggle_logo.png" alt="Kaggle" class="h-8" loading="lazy" />
+        <img src="ERS_logo.png" alt="Databricks" class="h-8" loading="lazy" />
+        <img src="GSoC-icon.svg" alt="GSoC" class="h-8" loading="lazy" />
+        <img src="Tensorflow_logo.png" alt="TensorFlow" class="h-8" loading="lazy" />
+        <img src="Udacity_logo.png" alt="Udacity" class="h-8" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
+    <div class="mb-10 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+      <h2 class="text-3xl font-bold">Featured Projects</h2>
+      <div class="flex flex-wrap gap-2 text-sm">
+        <button data-filter="all" class="rounded-full border border-slate-700 px-3 py-1 hover:border-indigo-400/60">All</button>
+        <button data-filter="GenAI" class="rounded-full border border-slate-700 px-3 py-1 hover:border-indigo-400/60">GenAI</button>
+        <button data-filter="Streaming" class="rounded-full border border-slate-700 px-3 py-1 hover:border-indigo-400/60">Streaming</button>
+        <button data-filter="Agents" class="rounded-full border border-slate-700 px-3 py-1 hover:border-indigo-400/60">Agents</button>
+        <button data-filter="RAG" class="rounded-full border border-slate-700 px-3 py-1 hover:border-indigo-400/60">RAG</button>
+      </div>
+      <a href="project.html" class="text-sm text-indigo-300 hover:underline">All projects →</a>
+    </div>
+
+    <div id="projectsGrid" class="grid grid-cols-1 gap-6 md:grid-cols-2">
+      <article class="reveal tilt group rounded-3xl border border-slate-800/70 bg-slate-900/40 p-6 transition hover:border-indigo-400/50" data-tags="GenAI">
+        <div class="mb-4 flex items-center justify-between">
+          <h3 class="text-xl font-semibold">Agentic AI from Demos → Production (AgentBricks)</h3>
+          <span class="rounded-full bg-indigo-500/15 px-2 py-0.5 text-xs text-indigo-300">GenAI</span>
+        </div>
+        <p class="text-slate-300">Designed evaluation framework on Databricks to move multi‑agent systems into production with UC‑governed datasets, MLflow tracking, and telemetry dashboards.</p>
+        <ul class="mt-3 list-disc space-y-1 pl-5 text-sm text-slate-400">
+          <li>Tools: DLT, MLflow, UC, Mosaic AI</li>
+          <li>Impact: Faster promotion cycles, measurable reliability</li>
+        </ul>
+      </article>
+
+      <article class="reveal tilt group rounded-3xl border border-slate-800/70 bg-slate-900/40 p-6 transition hover:border-indigo-400/50" data-tags="Streaming">
+        <div class="mb-4 flex items-center justify-between">
+          <h3 class="text-xl font-semibold">Real‑time Network Anomaly Detection</h3>
+          <span class="rounded-full bg-emerald-500/15 px-2 py-0.5 text-xs text-emerald-300">Streaming</span>
+        </div>
+        <p class="text-slate-300">PRTG → Kafka/Kinesis → DLT pipeline with Pandas UDFs using Isolation Forest & SHAP, delivering per‑event feature importances and alerts.</p>
+        <ul class="mt-3 list-disc space-y-1 pl-5 text-sm text-slate-400">
+          <li>Latency: sub‑minute anomaly detection</li>
+          <li>Ops: Auto‑retraining on concept drift</li>
+        </ul>
+      </article>
+
+      <article class="reveal tilt group rounded-3xl border border-slate-800/70 bg-slate-900/40 p-6 transition hover:border-indigo-400/50" data-tags="Agents">
+        <div class="mb-4 flex items-center justify-between">
+          <h3 class="text-xl font-semibold">AMIGA — Automated Code Migration Agent</h3>
+          <span class="rounded-full bg-fuchsia-500/15 px-2 py-0.5 text-xs text-fuchsia-300">Agents</span>
+        </div>
+        <p class="text-slate-300">Multi‑agent orchestration for refactoring legacy code to modern stacks with test generation, static analysis, and CI hooks.</p>
+        <ul class="mt-3 list-disc space-y-1 pl-5 text-sm text-slate-400">
+          <li>Result: 30–50% faster migrations (pilot)</li>
+          <li>Quality: Guardrails + eval harness</li>
+        </ul>
+      </article>
+
+      <article class="reveal tilt group rounded-3xl border border-slate-800/70 bg-slate-900/40 p-6 transition hover:border-indigo-400/50" data-tags="RAG">
+        <div class="mb-4 flex items-center justify-between">
+          <h3 class="text-xl font-semibold">Conversational Tourism Concierge (RAG)</h3>
+          <span class="rounded-full bg-yellow-500/15 px-2 py-0.5 text-xs text-yellow-300">RAG</span>
+        </div>
+        <p class="text-slate-300">Hyper‑personalized itinerary planner with real‑time weather/events, access‑controlled retrieval, and multi‑workspace UC governance.</p>
+        <ul class="mt-3 list-disc space-y-1 pl-5 text-sm text-slate-400">
+          <li>Stack: Delta Lake, Vector search, LangChain‑style orchestration</li>
+          <li>Security: Row/column‑level controls via UC</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="experience" class="border-y border-slate-800/70 bg-slate-900/40">
+    <div class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+      <h2 class="mb-10 text-3xl font-bold">Experience</h2>
+      <ol class="relative ml-3 border-s-l border-slate-800">
+        <li class="mb-10 ms-6 reveal">
+          <span class="absolute -start-2 mt-1 h-3 w-3 rounded-full bg-indigo-400"></span>
+          <h3 class="text-lg font-semibold">Celebal Technologies — AI Architect</h3>
+          <p class="text-sm text-slate-400">Agentic AI solutions on Databricks, evaluation frameworks, enterprise RAG architectures.</p>
+        </li>
+        <li class="mb-10 ms-6 reveal">
+          <span class="absolute -start-2 mt-1 h-3 w-3 rounded-full bg-emerald-400"></span>
+          <h3 class="text-lg font-semibold">Data Scientist — Real‑time ML</h3>
+          <p class="text-sm text-slate-400">Streaming pipelines, anomaly detection, AIOps for network & sensor data.</p>
+        </li>
+        <li class="mb-2 ms-6 reveal">
+          <span class="absolute -start-2 mt-1 h-3 w-3 rounded-full bg-yellow-400"></span>
+          <h3 class="text-lg font-semibold">Open‑source & Research</h3>
+          <p class="text-sm text-slate-400">GSoC contributor; Amazonia archaeology AI (OpenAI to Z Challenge) using LIDAR & satellite data.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="talks" class="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
+    <h2 class="mb-10 text-3xl font-bold">Talks & Certifications</h2>
+    <div class="grid grid-cols-1 gap-6 md:grid-cols-3">
+      <div class="reveal rounded-3xl border border-slate-800/70 bg-slate-900/40 p-6">
+        <h3 class="font-semibold">Tech Talk: Evaluating AI Agents via AgentBricks</h3>
+        <p class="mt-2 text-sm text-slate-400">Designing KPIs, datasets, and guardrails for production agents on Databricks.</p>
+      </div>
+      <div class="reveal rounded-3xl border border-slate-800/70 bg-slate-900/40 p-6">
+        <h3 class="font-semibold">Databricks Certifications</h3>
+        <p class="mt-2 text-sm text-slate-400">Solution Architect • GenAI Engineer Associate • Data Engineer</p>
+      </div>
+      <div class="reveal rounded-3xl border border-slate-800/70 bg-slate-900/40 p-6">
+        <h3 class="font-semibold">Community & Writing</h3>
+        <p class="mt-2 text-sm text-slate-400">Blogs on RAG, streaming ML, and UC governance. (Link your posts)</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="border-t border-slate-800/70 bg-gradient-to-b from-slate-900/40 to-slate-950">
+    <div class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+      <div class="rounded-3xl border border-slate-800/70 bg-slate-900/50 p-8">
+        <h2 class="text-2xl font-bold">Let’s build something production‑ready.</h2>
+        <p class="mt-2 max-w-prose text-slate-300">Open to architecting end‑to‑end GenAI systems, streaming ML, and agent evaluation platforms. Mentoring and advisory too.</p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <button id="copyEmail" class="rounded-xl bg-indigo-500 px-4 py-2 font-semibold text-white hover:bg-indigo-400">Copy Email</button>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" class="rounded-xl border border-slate-700 px-4 py-2 hover:border-indigo-400/60">LinkedIn</a>
+          <a href="https://www.kaggle.com/" target="_blank" rel="noreferrer" class="rounded-xl border border-slate-700 px-4 py-2 hover:border-indigo-400/60">Kaggle</a>
+          <a href="https://github.com/Purvanshsingh" target="_blank" rel="noreferrer" class="rounded-xl border border-slate-700 px-4 py-2 hover:border-indigo-400/60">GitHub</a>
+        </div>
+        <p id="copyMsg" class="mt-2 text-sm text-emerald-300 hidden">Email copied to clipboard!</p>
+      </div>
+      <p class="mt-6 text-center text-xs text-slate-500">© <span id="y"></span> Purvansh Singh • Built with Tailwind • Deployed on GitHub Pages • Press <kbd>⌘/Ctrl</kbd>+<kbd>K</kbd> for command palette</p>
+    </div>
+  </section>
+
+  <div class="cursor-ring" id="cursor"></div>
+  <div class="cmdk-overlay" id="cmdkOverlay"></div>
+  <div class="cmdk" id="cmdk">
+    <div class="p-4 border-b border-slate-800">
+      <input id="cmdkInput" class="w-full bg-transparent p-3 rounded-xl border border-slate-700/60 cmdk-enter" placeholder="Search sections… (try: projects, talks, resume)" />
+    </div>
+    <div class="p-3 grid gap-2">
+      <button data-jump="#projects" class="text-left rounded-xl border border-slate-800 p-3 hover:border-indigo-400/60">Jump to Projects</button>
+      <button data-jump="#experience" class="text-left rounded-xl border border-slate-800 p-3 hover:border-indigo-400/60">Jump to Experience</button>
+      <button data-jump="#talks" class="text-left rounded-xl border border-slate-800 p-3 hover:border-indigo-400/60">Jump to Talks & Certs</button>
+      <a href="resume.pdf" class="text-left rounded-xl border border-slate-800 p-3 hover:border-indigo-400/60">Open Resume</a>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+
+    // THEME TOGGLE (persists)
+    const themeToggle = document.getElementById('themeToggle');
+    if (localStorage.getItem('theme') === 'light') {
+      document.body.classList.remove('bg-slate-950','text-slate-100');
+      document.body.classList.add('bg-white','text-slate-900');
+    }
+    themeToggle?.addEventListener('click', () => {
+      const light = !document.body.classList.contains('bg-white');
+      document.body.classList.toggle('bg-white', light);
+      document.body.classList.toggle('text-slate-900', light);
+      document.body.classList.toggle('bg-slate-950', !light);
+      document.body.classList.toggle('text-slate-100', !light);
+      localStorage.setItem('theme', light ? 'light' : 'dark');
+    });
+
+    // TYPEWRITER
+    const TW_TEXTS = [
+      'Ship agents with guardrails, not just demos.',
+      'Evaluate, observe, and promote reliably on Databricks.',
+      'Streaming ML that explains itself with SHAP.'
+    ];
+    let twI=0, twJ=0, twDel=false; const twEl=document.getElementById('typewriter');
+    function type() { if (!twEl) return; const word = TW_TEXTS[twI]; twEl.textContent = word.slice(0, twJ);
+      if (!twDel && twJ++ === word.length+6) twDel=true; if (twDel && twJ-- === 0) { twDel=false; twI=(twI+1)%TW_TEXTS.length; } setTimeout(type, twDel?40:70); }
+    type();
+
+    // PARTICLE BACKGROUND
+    const canvas = document.getElementById('particles');
+    if (canvas) {
+      const ctx = canvas.getContext('2d'); let w, h, dpr = window.devicePixelRatio || 1;
+      const particles = Array.from({length: 80}, () => ({ x: Math.random(), y: Math.random(), vx: (Math.random()-0.5)/400, vy: (Math.random()-0.5)/400 }));
+      function resize(){ w=canvas.clientWidth; h=canvas.clientHeight; canvas.width=w*dpr; canvas.height=h*dpr; ctx.setTransform(dpr,0,0,dpr,0,0);} resize();
+      window.addEventListener('resize', resize);
+      function step(){ ctx.clearRect(0,0,w,h); particles.forEach(p=>{ p.x+=p.vx; p.y+=p.vy; if(p.x<0||p.x>1) p.vx*=-1; if(p.y<0||p.y>1) p.vy*=-1; });
+        for(let i=0;i<particles.length;i++){
+          const p=particles[i]; ctx.beginPath(); ctx.arc(p.x*w,p.y*h,1.5,0,Math.PI*2); ctx.fillStyle='rgba(148,163,184,.7)'; ctx.fill();
+          for(let j=i+1;j<particles.length;j++){ const q=particles[j]; const dx=(p.x-q.x)*w, dy=(p.y-q.y)*h; const dist=Math.hypot(dx,dy); if(dist<120){ ctx.strokeStyle=`rgba(99,102,241,${1-dist/120})`; ctx.lineWidth=0.6; ctx.beginPath(); ctx.moveTo(p.x*w,p.y*h); ctx.lineTo(q.x*w,q.y*h); ctx.stroke(); } }
+        }
+        requestAnimationFrame(step);
+      } step();
+    }
+
+    // SCROLL REVEAL
+    const io = new IntersectionObserver(entries=>{ entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('visible'); }); }, { threshold: 0.2 });
+    document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+    // TILT EFFECT (cards)
+    document.querySelectorAll('.tilt').forEach(card=>{
+      card.addEventListener('mousemove', (e)=>{
+        const r = card.getBoundingClientRect(); const x = (e.clientX - r.left)/r.width - .5; const y = (e.clientY - r.top)/r.height - .5;
+        card.style.transform = `perspective(800px) rotateY(${x*10}deg) rotateX(${ -y*10}deg)`;
+      });
+      card.addEventListener('mouseleave', ()=> card.style.transform='');
+    });
+
+    // PROJECT FILTERS
+    const grid = document.getElementById('projectsGrid');
+    document.querySelectorAll('[data-filter]').forEach(btn=>{
+      btn.addEventListener('click', ()=>{
+        const tag = btn.getAttribute('data-filter');
+        grid.querySelectorAll('article').forEach(a=>{
+          const dt = a.getAttribute('data-tags')||''; const show = tag==='all' || dt.includes(tag);
+          a.style.display = show ? '' : 'none';
+        });
+      });
+    });
+
+    // MAGNETIC BUTTONS (hero CTAs)
+    document.querySelectorAll('#home a, #home button').forEach(el=>{
+      el.classList.add('magnetic');
+      el.addEventListener('mousemove', (e)=>{
+        const r = el.getBoundingClientRect(); const dx = (e.clientX - (r.left + r.width/2)) * 0.1; const dy = (e.clientY - (r.top + r.height/2)) * 0.1; el.style.transform = `translate(${dx}px, ${dy}px)`;
+      });
+      el.addEventListener('mouseleave', ()=>{ el.style.transform=''; });
+    });
+
+    // CUSTOM CURSOR RING
+    const ring = document.getElementById('cursor');
+    window.addEventListener('mousemove', (e)=>{ ring.style.transform = `translate(${e.clientX}px, ${e.clientY}px)`; });
+    document.querySelectorAll('a,button').forEach(el=>{
+      el.addEventListener('mouseenter', ()=>{ ring.style.width='40px'; ring.style.height='40px'; ring.style.borderColor='rgba(99,102,241,1)'; });
+      el.addEventListener('mouseleave', ()=>{ ring.style.width='28px'; ring.style.height='28px'; ring.style.borderColor='rgba(148,163,184,.45)'; });
+    });
+
+    // COMMAND PALETTE (⌘/Ctrl + K)
+    const overlay = document.getElementById('cmdkOverlay');
+    const cmdk = document.getElementById('cmdk');
+    const input = document.getElementById('cmdkInput');
+    function openCmd(){ overlay.style.display='block'; cmdk.style.display='block'; input.focus(); }
+    function closeCmd(){ overlay.style.display='none'; cmdk.style.display='none'; }
+    window.addEventListener('keydown', (e)=>{ if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase()==='k') { e.preventDefault(); openCmd(); } if (e.key==='Escape') closeCmd(); });
+    overlay.addEventListener('click', closeCmd);
+    document.querySelectorAll('[data-jump]').forEach(b=> b.addEventListener('click', ()=>{ closeCmd(); const id=b.getAttribute('data-jump'); document.querySelector(id)?.scrollIntoView({behavior:'smooth'});}));
+    input?.addEventListener('input', ()=>{ const q = input.value.toLowerCase(); cmdk.querySelectorAll('button, a').forEach(n=>{ n.style.display = n.textContent.toLowerCase().includes(q) ? '' : 'none'; }); });
+
+    // Copy email
+    const copyBtn = document.getElementById('copyEmail');
+    const copyMsg = document.getElementById('copyMsg');
+    copyBtn?.addEventListener('click', async ()=>{
+      try { await navigator.clipboard.writeText('your@email'); copyMsg?.classList.remove('hidden'); setTimeout(()=>copyMsg?.classList.add('hidden'), 1600); } catch(e) {}
+    });
+  </script>
+</body>
 </html>
