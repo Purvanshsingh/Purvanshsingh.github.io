@@ -1,368 +1,256 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Purvansh Singh — AI Architect & ML Engineer</title>
-  <meta name="description" content="Portfolio of Purvansh Singh — AI Architect & ML Engineer specializing in Agentic AI, Databricks, real-time anomaly detection, and enterprise GenAI solutions." />
-  <link rel="icon" href="assets/favicon.png" />
-  <meta property="og:title" content="Purvansh Singh — AI Architect & ML Engineer" />
-  <meta property="og:description" content="Agentic AI • Databricks • Real‑time ML • RAG" />
-  <meta property="og:type" content="website" />
-  <meta property="og:image" content="HDR.png" />
-  <meta property="og:url" content="https://purvanshsingh.github.io" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Purvansh Singh — AI Architect & ML Engineer" />
-  <meta name="twitter:description" content="Agentic AI • Databricks • Real‑time ML • RAG" />
-  <meta name="twitter:image" content="HDR.png" />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Purvansh Singh",
-    "jobTitle": "AI Architect & Machine Learning Engineer",
-    "url": "https://purvanshsingh.github.io",
-    "sameAs": [
-      "https://github.com/Purvanshsingh",
-      "https://www.linkedin.com/in/",
-      "https://www.kaggle.com/"
-    ]
-  }
-  </script>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <style>
-    :root { --ring: 255 255 255; }
-    .hero-bg { background-image: radial-gradient(80rem 30rem at 10% -10%, rgba(99,102,241,.25), transparent 60%), radial-gradient(60rem 30rem at 90% 0%, rgba(16,185,129,.25), transparent 50%); }
-    .dot-grid { background-image: radial-gradient(circle at 1px 1px, rgba(100,116,139,.25) 1px, transparent 0); background-size: 22px 22px; }
-    .glass { backdrop-filter: blur(6px); background: rgba(255,255,255,.06); }
-    .animate-gradient { background: linear-gradient(90deg, #6366f1, #22d3ee, #10b981); background-size: 300% 300%; animation: gradientShift 8s ease infinite; }
-    @keyframes gradientShift { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
-    .reveal { opacity: 0; transform: translateY(14px); transition: all .7s cubic-bezier(.2,.8,.2,1); }
-    .reveal.visible { opacity: 1; transform: none; }
-    .tilt { transition: transform .08s linear; transform-style: preserve-3d; }
-    .tilt .tilt-child { transform: translateZ(24px); }
-    .glow { box-shadow: 0 0 0 0 rgba(99,102,241,.5); animation: pulseGlow 2.2s ease-out infinite; }
-    @keyframes pulseGlow { 0% {box-shadow: 0 0 0 0 rgba(99,102,241,.45);} 70% {box-shadow: 0 0 0 18px rgba(99,102,241,0);} 100% {box-shadow: 0 0 0 0 rgba(99,102,241,0);} }
-    .magnetic { position: relative; }
-    .cursor-ring { position: fixed; left:0; top:0; width:28px; height:28px; border:1px solid rgba(148,163,184,.45); border-radius:999px; pointer-events:none; transform: translate(-50%, -50%); z-index: 60; transition: transform .08s ease-out, width .2s, height .2s, border-color .2s; mix-blend-mode: difference; }
-    .cmdk-enter { outline: none; }
-    .cmdk-overlay { position: fixed; inset:0; background: rgba(2,6,23,.6); backdrop-filter: blur(4px); display:none; z-index:70; }
-    .cmdk { position: fixed; left: 50%; top: 18%; transform: translateX(-50%); width: 92%; max-width: 720px; border-radius: 1rem; border: 1px solid rgba(148,163,184,.2); background: rgba(2,6,23,.9); display:none; z-index:80; }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Purvansh Singh — Senior Data Scientist & AI Architect</title>
+  <meta name="description" content="Purvansh Singh — Senior Data Scientist, AI Architect and Databricks Solution Architect Champion. Agentic AI, RAG, LLM fine-tuning and MLOps, shipped to production.">
+  <meta name="theme-color" content="#0a0a0b">
+  <meta property="og:title" content="Purvansh Singh — Senior Data Scientist & AI Architect">
+  <meta property="og:description" content="A portfolio you can run inference on. Agentic AI · RAG · LLM fine-tuning · MLOps.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://purvanshsingh.github.io/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0a0b'/%3E%3Ccircle cx='20' cy='44' r='7' fill='%23ff4a1c'/%3E%3Ccircle cx='44' cy='20' r='7' fill='%23f3efe6'/%3E%3Cpath d='M20 44 44 20' stroke='%23f3efe6' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
-<body class="bg-slate-950 text-slate-100 antialiased">
-  <header class="sticky top-0 z-50 border-b border-slate-800/70 bg-slate-950/80 supports-backdrop-blur:bg-slate-950/60 backdrop-blur">
-    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-      <div class="flex h-16 items-center justify-between">
-        <a href="#home" class="text-lg font-semibold tracking-tight">PS</a>
-        <nav class="hidden gap-6 text-sm font-medium md:flex">
-          <a href="#projects" class="hover:text-indigo-300">Projects</a>
-          <a href="#experience" class="hover:text-indigo-300">Experience</a>
-          <a href="#talks" class="hover:text-indigo-300">Talks & Certs</a>
-          <a href="#contact" class="hover:text-indigo-300">Contact</a>
-        </nav>
-        <div class="flex items-center gap-3">
-          <button id="themeToggle" aria-label="Toggle theme" class="rounded-xl border border-slate-700 px-3 py-1.5 hover:border-indigo-400/60"><span id="themeIcon">🌗</span></button>
-          <a href="https://github.com/Purvanshsingh" target="_blank" rel="noreferrer" class="rounded-xl border border-slate-700 px-3 py-1.5 hover:border-indigo-400/60">GitHub</a>
-          <a href="resume.pdf" class="rounded-xl bg-indigo-500 px-3 py-1.5 font-semibold text-white hover:bg-indigo-400 glow">Resume</a>
-        </div>
-      </div>
-    </div>
+<body>
+  <a class="skip" href="#card">Skip to content</a>
+  <div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="Purvansh Singh — back to top">
+      <i class="pulse" aria-hidden="true"></i>purvansh<b>.</b>singh
+      <span class="brand-status">serving · <span id="stepLabel">00/07</span></span>
+    </a>
+    <nav aria-label="Sections">
+      <a href="#card">card</a>
+      <a href="#runs">runs</a>
+      <a href="#registry">registry</a>
+      <a href="#embeddings">embeddings</a>
+      <a href="#playground">playground</a>
+      <a href="#evals">evals</a>
+      <a class="nav-cta" href="#contact">contact</a>
+    </nav>
   </header>
 
-  <section id="home" class="hero-bg relative overflow-hidden">
-    <canvas id="particles" class="absolute inset-0 opacity-30"></canvas>
-    <div class="absolute inset-0 dot-grid opacity-10"></div>
-    <div class="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 py-20 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:py-28">
-      <div>
-        <h1 class="text-4xl font-bold leading-tight sm:text-5xl">Purvansh Singh</h1>
-        <p class="mt-4 max-w-prose text-lg text-slate-300">
-          <span class="font-semibold text-indigo-300">Agentic AI</span>, <span class="font-semibold text-indigo-300">Databricks</span>, real‑time anomaly detection, and enterprise‑grade <span class="font-semibold text-indigo-300">RAG</span> systems.
-          <br><span id="typewriter" class="text-slate-400"></span>
+  <main id="top">
+
+    <!-- 00 · HERO ─────────────────────────────────────────── -->
+    <section class="hero" id="hero" data-step="00">
+      <canvas id="field" aria-hidden="true"></canvas>
+      <div class="wrap hero-inner">
+        <p class="kicker">run_id <b>purvansh-singh-v5</b><span class="sep">/</span>objective: minimise distance(<i>idea</i>, <i>production</i>)</p>
+        <h1 id="name"><span>Purvansh</span><span>Singh</span></h1>
+        <p class="role">Senior Data Scientist <i>·</i> AI Architect <i>·</i> Databricks Solution Architect Champion</p>
+        <p class="tagline">
+          <span id="tagline">I build <button type="button" class="tok" data-slot="0">enterprise AI systems</button> that <button type="button" class="tok" data-slot="1">actually reach production</button>.</span>
+          <button type="button" class="resample" id="resample">↻ sample again</button>
         </p>
-        <div class="mt-6 flex flex-wrap gap-3">
-          <span class="rounded-full bg-emerald-500/15 px-3 py-1 text-sm text-emerald-300">Databricks • DLT • MLflow • UC</span>
-          <span class="rounded-full bg-indigo-500/15 px-3 py-1 text-sm text-indigo-300">Multi‑Agent Orchestration</span>
-          <span class="rounded-full bg-pink-500/15 px-3 py-1 text-sm text-pink-300">Kafka/Kinesis Streaming</span>
-          <span class="rounded-full bg-yellow-500/15 px-3 py-1 text-sm text-yellow-300">LIDAR • Geospatial</span>
+        <div class="hud" aria-hidden="true">
+          <span>step <b id="hudStep">000000</b></span>
+          <span>loss <b id="hudLoss">—</b></span>
+          <canvas id="spark" width="240" height="56"></canvas>
+          <span class="hud-opt">particles <b id="hudN">0</b></span>
+          <span class="hud-opt">move your cursor through the name ↑</span>
+          <button type="button" id="reinit">↻ re-init weights</button>
         </div>
-        <div class="mt-8 flex gap-3">
-          <a href="#projects" class="rounded-xl bg-white/10 px-4 py-2 font-semibold ring-1 ring-white/10 hover:bg-white/15">See Projects</a>
-          <a href="#contact" class="rounded-xl bg-indigo-500 px-4 py-2 font-semibold text-white hover:bg-indigo-400">Get in Touch</a>
-        </div>
-        <div class="mt-8 grid grid-cols-3 gap-4">
-          <div class="glass rounded-2xl p-4 text-center">
-            <div class="text-3xl font-bold">4+ </div>
-            <div class="text-xs text-slate-400">Years in AI/ML</div>
+      </div>
+    </section>
+
+    <!-- 01 · MODEL CARD ───────────────────────────────────── -->
+    <section class="sec" id="card" data-step="01">
+      <div class="wrap">
+        <header class="sec-head rv">
+          <span class="idx"><b>01</b> — model card</span>
+          <h2 class="chaos">Read the <em>model card</em> first.</h2>
+        </header>
+
+        <div class="card-grid">
+          <div class="card-lede rv">
+            <p class="lede">I'm a senior data scientist and AI architect who has spent <strong>5+ years</strong> getting AI out of notebooks and into production — across BFSI, agriculture, hospitality, manufacturing and retail.</p>
+            <p>My work sits where models meet reality: agentic AI, RAG architectures, LLM fine-tuning and evaluation, and the MLOps, serving and observability that keep them honest on AWS, Azure and Databricks. I'm a Databricks Solution Architect Champion, a Google Summer of Code alum, a speaker at FOSS Jaipur, and currently pursuing an M.Tech in Artificial Intelligence at IIT Jodhpur.</p>
           </div>
-          <div class="glass rounded-2xl p-4 text-center">
-            <div class="text-3xl font-bold">10+ </div>
-            <div class="text-xs text-slate-400">Prod Deployments</div>
+
+          <dl class="spec rv">
+            <div><dt>model_id</dt><dd>purvansh-singh / ai-architect</dd></div>
+            <div><dt>version</dt><dd>5.x <span class="dim">— years in production</span></dd></div>
+            <div><dt>base_model</dt><dd>B.Tech Computer Science <span class="dim">· Poornima Institute of Engineering &amp; Technology, 2018–22</span></dd></div>
+            <div><dt>fine_tuning</dt><dd>M.Tech Artificial Intelligence <span class="dim">· IIT Jodhpur, in progress (’29)</span></dd></div>
+            <div><dt>adapters</dt><dd>Udacity ML Engineer Nanodegree <span class="dim">· 2020</span></dd></div>
+            <div><dt>modalities</dt><dd>classical ML · deep learning · NLP · GenAI · agents</dd></div>
+            <div><dt>runtimes</dt><dd>AWS · Azure · Databricks · GCP</dd></div>
+            <div><dt>serving_region</dt><dd>Jaipur, IN <span class="dim">→ open to relocation:</span> Bengaluru</dd></div>
+            <div><dt>license</dt><dd>open-source friendly <span class="dim">· GSoC ’21</span></dd></div>
+          </dl>
+        </div>
+
+        <ul class="stats rv" id="stats">
+          <li><b data-to="5" data-suffix="+">5+</b><span>years shipping AI to production</span></li>
+          <li><b data-to="5">5</b><span>industries deployed into</span></li>
+          <li><b data-to="1" data-suffix="M">1M</b><span>queries a month, served by Cubby</span></li>
+          <li><b data-to="63">63</b><span>MCP tools open-sourced</span></li>
+          <li><b data-to="0.946" data-dec="3">0.946</b><span>F1 on gearbox fault prediction</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 02 · RUNS ─────────────────────────────────────────── -->
+    <section class="sec" id="runs" data-step="02">
+      <div class="wrap">
+        <header class="sec-head rv">
+          <span class="idx"><b>02</b> — experiment tracking</span>
+          <h2 class="chaos">Every job is a <em>training run</em>.</h2>
+          <p class="sec-sub">Three runs logged so far. One is still going. Click a run to see what it logged.</p>
+        </header>
+        <div class="runs rv" id="runsList"></div>
+      </div>
+    </section>
+
+    <!-- 03 · REGISTRY ─────────────────────────────────────── -->
+    <section class="sec" id="registry" data-step="03">
+      <div class="wrap">
+        <header class="sec-head rv">
+          <span class="idx"><b>03</b> — model registry</span>
+          <h2 class="chaos">Things that made it to <em>production</em>.</h2>
+          <p class="sec-sub">Registered versions, with the metrics that mattered.</p>
+        </header>
+        <div class="registry" id="registryGrid"></div>
+      </div>
+    </section>
+
+    <!-- 04 · EMBEDDINGS ───────────────────────────────────── -->
+    <section class="sec" id="embeddings" data-step="04">
+      <div class="wrap">
+        <header class="sec-head rv">
+          <span class="idx"><b>04</b> — embedding space</span>
+          <h2 class="chaos">Skills, projected to <em>two dimensions</em>.</h2>
+          <p class="sec-sub">Hover a point to find its nearest neighbours. Coordinates are hand-placed, not t-SNE — the clusters are real.</p>
+        </header>
+        <div class="embed rv" id="embed">
+          <div class="embed-stage">
+            <canvas id="embedCanvas" role="img" aria-label="Scatter plot of skills grouped into six clusters. The full list follows below."></canvas>
+            <label class="embed-query">
+              <span>query</span>
+              <input id="embedQuery" type="search" placeholder="try: rag, spark, azure…" autocomplete="off" spellcheck="false">
+            </label>
           </div>
-          <div class="glass rounded-2xl p-4 text-center">
-            <div class="text-3xl font-bold">5 </div>
-            <div class="text-xs text-slate-400">Tech Talks</div>
+          <aside class="nn" id="nn"></aside>
+        </div>
+        <div class="skill-list rv" id="skillList"></div>
+      </div>
+    </section>
+
+    <!-- 05 · PLAYGROUND ───────────────────────────────────── -->
+    <section class="sec" id="playground" data-step="05">
+      <div class="wrap">
+        <header class="sec-head rv">
+          <span class="idx"><b>05</b> — playground</span>
+          <h2 class="chaos">Don't read. <em>Talk to my model.</em></h2>
+          <p class="sec-sub">A tiny agent with real tool calls over this résumé. It's scripted and runs entirely in your browser — no LLM, no API, so it literally cannot hallucinate.</p>
+        </header>
+
+        <div class="pg rv">
+          <div class="pg-bar">
+            <span class="pg-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="pg-title">talk-to-my-model</span>
+            <span class="pg-meta">in-browser · 0 API calls · press <kbd>/</kbd> to focus</span>
+          </div>
+          <aside class="pg-tools" aria-label="Registered tools">
+            <p class="pg-h">tools/list</p>
+            <ul id="toolList"></ul>
+            <p class="pg-note">Read tools run freely. Write tools stop and ask a human — same rule as my <a href="https://github.com/Purvanshsingh/DatabricksMCP" target="_blank" rel="noopener">DatabricksMCP</a> server.</p>
+          </aside>
+          <div class="pg-main">
+            <div class="pg-log" id="pgLog" role="log" aria-live="polite"></div>
+            <div class="pg-sugs" id="pgSugs"></div>
+            <form class="pg-form" id="pgForm" autocomplete="off">
+              <span aria-hidden="true">›</span>
+              <input id="pgInput" type="text" placeholder="Ask about Purvansh — projects, skills, experience…" aria-label="Ask the agent a question" maxlength="200">
+              <button type="submit">run ↵</button>
+            </form>
           </div>
         </div>
       </div>
-      <div class="relative">
-        <img src="HDR.png" alt="Portrait of Purvansh Singh" class="mx-auto w-72 rounded-3xl shadow-2xl ring-1 ring-white/10" loading="lazy" />
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="border-y border-slate-800/70 bg-slate-900/40">
-    <div class="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
-      <div class="flex flex-wrap items-center justify-center gap-6 opacity-80">
-        <img src="Kaggle_logo.png" alt="Kaggle" class="h-8" loading="lazy" />
-        <img src="ERS_logo.png" alt="Databricks" class="h-8" loading="lazy" />
-        <img src="GSoC-icon.svg" alt="GSoC" class="h-8" loading="lazy" />
-        <img src="Tensorflow_logo.png" alt="TensorFlow" class="h-8" loading="lazy" />
-        <img src="Udacity_logo.png" alt="Udacity" class="h-8" loading="lazy" />
-      </div>
-    </div>
-  </section>
-
-  <section id="projects" class="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
-    <div class="mb-10 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
-      <h2 class="text-3xl font-bold">Featured Projects</h2>
-      <div class="flex flex-wrap gap-2 text-sm">
-        <button data-filter="all" class="rounded-full border border-slate-700 px-3 py-1 hover:border-indigo-400/60">All</button>
-        <button data-filter="GenAI" class="rounded-full border border-slate-700 px-3 py-1 hover:border-indigo-400/60">GenAI</button>
-        <button data-filter="Streaming" class="rounded-full border border-slate-700 px-3 py-1 hover:border-indigo-400/60">Streaming</button>
-        <button data-filter="Agents" class="rounded-full border border-slate-700 px-3 py-1 hover:border-indigo-400/60">Agents</button>
-        <button data-filter="RAG" class="rounded-full border border-slate-700 px-3 py-1 hover:border-indigo-400/60">RAG</button>
-      </div>
-      <a href="project.html" class="text-sm text-indigo-300 hover:underline">All projects →</a>
-    </div>
-
-    <div id="projectsGrid" class="grid grid-cols-1 gap-6 md:grid-cols-2">
-      <article class="reveal tilt group rounded-3xl border border-slate-800/70 bg-slate-900/40 p-6 transition hover:border-indigo-400/50" data-tags="GenAI">
-        <div class="mb-4 flex items-center justify-between">
-          <h3 class="text-xl font-semibold">Agentic AI from Demos → Production (AgentBricks)</h3>
-          <span class="rounded-full bg-indigo-500/15 px-2 py-0.5 text-xs text-indigo-300">GenAI</span>
+    <!-- 06 · EVALS ────────────────────────────────────────── -->
+    <section class="sec" id="evals" data-step="06">
+      <div class="wrap">
+        <header class="sec-head rv">
+          <span class="idx"><b>06</b> — evals</span>
+          <h2 class="chaos">Independently <em>benchmarked</em>.</h2>
+          <p class="sec-sub">Don't take the model's word for it. Every credential links to its verifier.</p>
+        </header>
+        <div class="evals">
+          <div class="rv">
+            <h3 class="col-h">Certifications</h3>
+            <ol class="board" id="certList"></ol>
+          </div>
+          <div class="rv">
+            <h3 class="col-h">Awards &amp; recognition</h3>
+            <ol class="board" id="awardList"></ol>
+          </div>
         </div>
-        <p class="text-slate-300">Designed evaluation framework on Databricks to move multi‑agent systems into production with UC‑governed datasets, MLflow tracking, and telemetry dashboards.</p>
-        <ul class="mt-3 list-disc space-y-1 pl-5 text-sm text-slate-400">
-          <li>Tools: DLT, MLflow, UC, Mosaic AI</li>
-          <li>Impact: Faster promotion cycles, measurable reliability</li>
-        </ul>
-      </article>
-
-      <article class="reveal tilt group rounded-3xl border border-slate-800/70 bg-slate-900/40 p-6 transition hover:border-indigo-400/50" data-tags="Streaming">
-        <div class="mb-4 flex items-center justify-between">
-          <h3 class="text-xl font-semibold">Real‑time Network Anomaly Detection</h3>
-          <span class="rounded-full bg-emerald-500/15 px-2 py-0.5 text-xs text-emerald-300">Streaming</span>
-        </div>
-        <p class="text-slate-300">PRTG → Kafka/Kinesis → DLT pipeline with Pandas UDFs using Isolation Forest & SHAP, delivering per‑event feature importances and alerts.</p>
-        <ul class="mt-3 list-disc space-y-1 pl-5 text-sm text-slate-400">
-          <li>Latency: sub‑minute anomaly detection</li>
-          <li>Ops: Auto‑retraining on concept drift</li>
-        </ul>
-      </article>
-
-      <article class="reveal tilt group rounded-3xl border border-slate-800/70 bg-slate-900/40 p-6 transition hover:border-indigo-400/50" data-tags="Agents">
-        <div class="mb-4 flex items-center justify-between">
-          <h3 class="text-xl font-semibold">AMIGA — Automated Code Migration Agent</h3>
-          <span class="rounded-full bg-fuchsia-500/15 px-2 py-0.5 text-xs text-fuchsia-300">Agents</span>
-        </div>
-        <p class="text-slate-300">Multi‑agent orchestration for refactoring legacy code to modern stacks with test generation, static analysis, and CI hooks.</p>
-        <ul class="mt-3 list-disc space-y-1 pl-5 text-sm text-slate-400">
-          <li>Result: 30–50% faster migrations (pilot)</li>
-          <li>Quality: Guardrails + eval harness</li>
-        </ul>
-      </article>
-
-      <article class="reveal tilt group rounded-3xl border border-slate-800/70 bg-slate-900/40 p-6 transition hover:border-indigo-400/50" data-tags="RAG">
-        <div class="mb-4 flex items-center justify-between">
-          <h3 class="text-xl font-semibold">Conversational Tourism Concierge (RAG)</h3>
-          <span class="rounded-full bg-yellow-500/15 px-2 py-0.5 text-xs text-yellow-300">RAG</span>
-        </div>
-        <p class="text-slate-300">Hyper‑personalized itinerary planner with real‑time weather/events, access‑controlled retrieval, and multi‑workspace UC governance.</p>
-        <ul class="mt-3 list-disc space-y-1 pl-5 text-sm text-slate-400">
-          <li>Stack: Delta Lake, Vector search, LangChain‑style orchestration</li>
-          <li>Security: Row/column‑level controls via UC</li>
-        </ul>
-      </article>
-    </div>
-  </section>
-
-  <section id="experience" class="border-y border-slate-800/70 bg-slate-900/40">
-    <div class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
-      <h2 class="mb-10 text-3xl font-bold">Experience</h2>
-      <ol class="relative ml-3 border-s-l border-slate-800">
-        <li class="mb-10 ms-6 reveal">
-          <span class="absolute -start-2 mt-1 h-3 w-3 rounded-full bg-indigo-400"></span>
-          <h3 class="text-lg font-semibold">Celebal Technologies — AI Architect</h3>
-          <p class="text-sm text-slate-400">Agentic AI solutions on Databricks, evaluation frameworks, enterprise RAG architectures.</p>
-        </li>
-        <li class="mb-10 ms-6 reveal">
-          <span class="absolute -start-2 mt-1 h-3 w-3 rounded-full bg-emerald-400"></span>
-          <h3 class="text-lg font-semibold">Data Scientist — Real‑time ML</h3>
-          <p class="text-sm text-slate-400">Streaming pipelines, anomaly detection, AIOps for network & sensor data.</p>
-        </li>
-        <li class="mb-2 ms-6 reveal">
-          <span class="absolute -start-2 mt-1 h-3 w-3 rounded-full bg-yellow-400"></span>
-          <h3 class="text-lg font-semibold">Open‑source & Research</h3>
-          <p class="text-sm text-slate-400">GSoC contributor; Amazonia archaeology AI (OpenAI to Z Challenge) using LIDAR & satellite data.</p>
-        </li>
-      </ol>
-    </div>
-  </section>
-
-  <section id="talks" class="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
-    <h2 class="mb-10 text-3xl font-bold">Talks & Certifications</h2>
-    <div class="grid grid-cols-1 gap-6 md:grid-cols-3">
-      <div class="reveal rounded-3xl border border-slate-800/70 bg-slate-900/40 p-6">
-        <h3 class="font-semibold">Tech Talk: Evaluating AI Agents via AgentBricks</h3>
-        <p class="mt-2 text-sm text-slate-400">Designing KPIs, datasets, and guardrails for production agents on Databricks.</p>
       </div>
-      <div class="reveal rounded-3xl border border-slate-800/70 bg-slate-900/40 p-6">
-        <h3 class="font-semibold">Databricks Certifications</h3>
-        <p class="mt-2 text-sm text-slate-400">Solution Architect • GenAI Engineer Associate • Data Engineer</p>
-      </div>
-      <div class="reveal rounded-3xl border border-slate-800/70 bg-slate-900/40 p-6">
-        <h3 class="font-semibold">Community & Writing</h3>
-        <p class="mt-2 text-sm text-slate-400">Blogs on RAG, streaming ML, and UC governance. (Link your posts)</p>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="contact" class="border-t border-slate-800/70 bg-gradient-to-b from-slate-900/40 to-slate-950">
-    <div class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
-      <div class="rounded-3xl border border-slate-800/70 bg-slate-900/50 p-8">
-        <h2 class="text-2xl font-bold">Let’s build something production‑ready.</h2>
-        <p class="mt-2 max-w-prose text-slate-300">Open to architecting end‑to‑end GenAI systems, streaming ML, and agent evaluation platforms. Mentoring and advisory too.</p>
-        <div class="mt-6 flex flex-wrap gap-3">
-          <button id="copyEmail" class="rounded-xl bg-indigo-500 px-4 py-2 font-semibold text-white hover:bg-indigo-400">Copy Email</button>
-          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" class="rounded-xl border border-slate-700 px-4 py-2 hover:border-indigo-400/60">LinkedIn</a>
-          <a href="https://www.kaggle.com/" target="_blank" rel="noreferrer" class="rounded-xl border border-slate-700 px-4 py-2 hover:border-indigo-400/60">Kaggle</a>
-          <a href="https://github.com/Purvanshsingh" target="_blank" rel="noreferrer" class="rounded-xl border border-slate-700 px-4 py-2 hover:border-indigo-400/60">GitHub</a>
+    <!-- 07 · CONTACT ──────────────────────────────────────── -->
+    <section class="sec contact" id="contact" data-step="07">
+      <div class="wrap">
+        <header class="sec-head rv">
+          <span class="idx"><b>07</b> — deploy</span>
+          <h2 class="chaos">Let's put something <em>in production.</em></h2>
+        </header>
+        <div class="contact-grid">
+          <div class="rv">
+            <p class="lede">Got a model stuck in a notebook, an agent that needs guardrails, or a platform that has to scale? That's my favourite kind of problem.</p>
+            <a class="big-cta" href="mailto:purvanshsingh@gmail.com?subject=Let%27s%20build%20something">purvanshsingh@gmail.com <span aria-hidden="true">↗</span></a>
+            <ul class="socials">
+              <li><a href="https://www.linkedin.com/in/purvanshsingh/" target="_blank" rel="noopener">LinkedIn</a></li>
+              <li><a href="https://github.com/Purvanshsingh" target="_blank" rel="noopener">GitHub</a></li>
+              <li><a href="https://medium.com/@purvanshsingh" target="_blank" rel="noopener">Medium</a></li>
+              <li><a href="https://www.kaggle.com/purvanshsingh" target="_blank" rel="noopener">Kaggle</a></li>
+            </ul>
+          </div>
+          <pre class="curl rv" aria-label="A joke API request"><code><span class="c-dim">$</span> curl -X POST purvanshsingh.github.io/v1/hire \
+    -d '{"role": "<span class="c-hot">your role here</span>", "start": "soon"}'
+
+<span class="c-dim">HTTP/1.1</span> <span class="c-hot">405</span> Method Not Allowed
+<span class="c-dim">{</span>
+  "error": "this is a static site",
+  "hint": "<span class="c-lime">email works better than curl</span>"
+<span class="c-dim">}</span></code></pre>
         </div>
-        <p id="copyMsg" class="mt-2 text-sm text-emerald-300 hidden">Email copied to clipboard!</p>
       </div>
-      <p class="mt-6 text-center text-xs text-slate-500">© <span id="y"></span> Purvansh Singh • Built with Tailwind • Deployed on GitHub Pages • Press <kbd>⌘/Ctrl</kbd>+<kbd>K</kbd> for command palette</p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <span>© <span id="year">2026</span> Purvansh Singh</span>
+      <span>Hand-built. No frameworks, no trackers, one canvas.</span>
+      <span>final loss <b id="footLoss">—</b></span>
     </div>
-  </section>
+  </footer>
 
-  <div class="cursor-ring" id="cursor"></div>
-  <div class="cmdk-overlay" id="cmdkOverlay"></div>
-  <div class="cmdk" id="cmdk">
-    <div class="p-4 border-b border-slate-800">
-      <input id="cmdkInput" class="w-full bg-transparent p-3 rounded-xl border border-slate-700/60 cmdk-enter" placeholder="Search sections… (try: projects, talks, resume)" />
-    </div>
-    <div class="p-3 grid gap-2">
-      <button data-jump="#projects" class="text-left rounded-xl border border-slate-800 p-3 hover:border-indigo-400/60">Jump to Projects</button>
-      <button data-jump="#experience" class="text-left rounded-xl border border-slate-800 p-3 hover:border-indigo-400/60">Jump to Experience</button>
-      <button data-jump="#talks" class="text-left rounded-xl border border-slate-800 p-3 hover:border-indigo-400/60">Jump to Talks & Certs</button>
-      <a href="resume.pdf" class="text-left rounded-xl border border-slate-800 p-3 hover:border-indigo-400/60">Open Resume</a>
-    </div>
-  </div>
+  <!-- global sampling temperature -->
+  <aside class="temp" aria-label="Sampling temperature for this page">
+    <label for="temp">temperature <output id="tempOut" for="temp">0.70</output></label>
+    <input id="temp" type="range" min="0" max="2" step="0.05" value="0.7">
+    <span class="temp-hint" id="tempHint">balanced</span>
+  </aside>
 
-  <script>
-    document.getElementById('y').textContent = new Date().getFullYear();
+  <div class="tok-pop" id="tokPop" hidden></div>
 
-    // THEME TOGGLE (persists)
-    const themeToggle = document.getElementById('themeToggle');
-    if (localStorage.getItem('theme') === 'light') {
-      document.body.classList.remove('bg-slate-950','text-slate-100');
-      document.body.classList.add('bg-white','text-slate-900');
-    }
-    themeToggle?.addEventListener('click', () => {
-      const light = !document.body.classList.contains('bg-white');
-      document.body.classList.toggle('bg-white', light);
-      document.body.classList.toggle('text-slate-900', light);
-      document.body.classList.toggle('bg-slate-950', !light);
-      document.body.classList.toggle('text-slate-100', !light);
-      localStorage.setItem('theme', light ? 'light' : 'dark');
-    });
+  <noscript>
+    <div class="noscript">This portfolio is interactive and needs JavaScript. The short version: Purvansh Singh, Senior Data Scientist &amp; AI Architect — <a href="mailto:purvanshsingh@gmail.com">purvanshsingh@gmail.com</a> · <a href="https://www.linkedin.com/in/purvanshsingh/">LinkedIn</a> · <a href="https://github.com/Purvanshsingh">GitHub</a>.</div>
+  </noscript>
 
-    // TYPEWRITER
-    const TW_TEXTS = [
-      'Ship agents with guardrails, not just demos.',
-      'Evaluate, observe, and promote reliably on Databricks.',
-      'Streaming ML that explains itself with SHAP.'
-    ];
-    let twI=0, twJ=0, twDel=false; const twEl=document.getElementById('typewriter');
-    function type() { if (!twEl) return; const word = TW_TEXTS[twI]; twEl.textContent = word.slice(0, twJ);
-      if (!twDel && twJ++ === word.length+6) twDel=true; if (twDel && twJ-- === 0) { twDel=false; twI=(twI+1)%TW_TEXTS.length; } setTimeout(type, twDel?40:70); }
-    type();
-
-    // PARTICLE BACKGROUND
-    const canvas = document.getElementById('particles');
-    if (canvas) {
-      const ctx = canvas.getContext('2d'); let w, h, dpr = window.devicePixelRatio || 1;
-      const particles = Array.from({length: 80}, () => ({ x: Math.random(), y: Math.random(), vx: (Math.random()-0.5)/400, vy: (Math.random()-0.5)/400 }));
-      function resize(){ w=canvas.clientWidth; h=canvas.clientHeight; canvas.width=w*dpr; canvas.height=h*dpr; ctx.setTransform(dpr,0,0,dpr,0,0);} resize();
-      window.addEventListener('resize', resize);
-      function step(){ ctx.clearRect(0,0,w,h); particles.forEach(p=>{ p.x+=p.vx; p.y+=p.vy; if(p.x<0||p.x>1) p.vx*=-1; if(p.y<0||p.y>1) p.vy*=-1; });
-        for(let i=0;i<particles.length;i++){
-          const p=particles[i]; ctx.beginPath(); ctx.arc(p.x*w,p.y*h,1.5,0,Math.PI*2); ctx.fillStyle='rgba(148,163,184,.7)'; ctx.fill();
-          for(let j=i+1;j<particles.length;j++){ const q=particles[j]; const dx=(p.x-q.x)*w, dy=(p.y-q.y)*h; const dist=Math.hypot(dx,dy); if(dist<120){ ctx.strokeStyle=`rgba(99,102,241,${1-dist/120})`; ctx.lineWidth=0.6; ctx.beginPath(); ctx.moveTo(p.x*w,p.y*h); ctx.lineTo(q.x*w,q.y*h); ctx.stroke(); } }
-        }
-        requestAnimationFrame(step);
-      } step();
-    }
-
-    // SCROLL REVEAL
-    const io = new IntersectionObserver(entries=>{ entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('visible'); }); }, { threshold: 0.2 });
-    document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-
-    // TILT EFFECT (cards)
-    document.querySelectorAll('.tilt').forEach(card=>{
-      card.addEventListener('mousemove', (e)=>{
-        const r = card.getBoundingClientRect(); const x = (e.clientX - r.left)/r.width - .5; const y = (e.clientY - r.top)/r.height - .5;
-        card.style.transform = `perspective(800px) rotateY(${x*10}deg) rotateX(${ -y*10}deg)`;
-      });
-      card.addEventListener('mouseleave', ()=> card.style.transform='');
-    });
-
-    // PROJECT FILTERS
-    const grid = document.getElementById('projectsGrid');
-    document.querySelectorAll('[data-filter]').forEach(btn=>{
-      btn.addEventListener('click', ()=>{
-        const tag = btn.getAttribute('data-filter');
-        grid.querySelectorAll('article').forEach(a=>{
-          const dt = a.getAttribute('data-tags')||''; const show = tag==='all' || dt.includes(tag);
-          a.style.display = show ? '' : 'none';
-        });
-      });
-    });
-
-    // MAGNETIC BUTTONS (hero CTAs)
-    document.querySelectorAll('#home a, #home button').forEach(el=>{
-      el.classList.add('magnetic');
-      el.addEventListener('mousemove', (e)=>{
-        const r = el.getBoundingClientRect(); const dx = (e.clientX - (r.left + r.width/2)) * 0.1; const dy = (e.clientY - (r.top + r.height/2)) * 0.1; el.style.transform = `translate(${dx}px, ${dy}px)`;
-      });
-      el.addEventListener('mouseleave', ()=>{ el.style.transform=''; });
-    });
-
-    // CUSTOM CURSOR RING
-    const ring = document.getElementById('cursor');
-    window.addEventListener('mousemove', (e)=>{ ring.style.transform = `translate(${e.clientX}px, ${e.clientY}px)`; });
-    document.querySelectorAll('a,button').forEach(el=>{
-      el.addEventListener('mouseenter', ()=>{ ring.style.width='40px'; ring.style.height='40px'; ring.style.borderColor='rgba(99,102,241,1)'; });
-      el.addEventListener('mouseleave', ()=>{ ring.style.width='28px'; ring.style.height='28px'; ring.style.borderColor='rgba(148,163,184,.45)'; });
-    });
-
-    // COMMAND PALETTE (⌘/Ctrl + K)
-    const overlay = document.getElementById('cmdkOverlay');
-    const cmdk = document.getElementById('cmdk');
-    const input = document.getElementById('cmdkInput');
-    function openCmd(){ overlay.style.display='block'; cmdk.style.display='block'; input.focus(); }
-    function closeCmd(){ overlay.style.display='none'; cmdk.style.display='none'; }
-    window.addEventListener('keydown', (e)=>{ if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase()==='k') { e.preventDefault(); openCmd(); } if (e.key==='Escape') closeCmd(); });
-    overlay.addEventListener('click', closeCmd);
-    document.querySelectorAll('[data-jump]').forEach(b=> b.addEventListener('click', ()=>{ closeCmd(); const id=b.getAttribute('data-jump'); document.querySelector(id)?.scrollIntoView({behavior:'smooth'});}));
-    input?.addEventListener('input', ()=>{ const q = input.value.toLowerCase(); cmdk.querySelectorAll('button, a').forEach(n=>{ n.style.display = n.textContent.toLowerCase().includes(q) ? '' : 'none'; }); });
-
-    // Copy email
-    const copyBtn = document.getElementById('copyEmail');
-    const copyMsg = document.getElementById('copyMsg');
-    copyBtn?.addEventListener('click', async ()=>{
-      try { await navigator.clipboard.writeText('your@email'); copyMsg?.classList.remove('hidden'); setTimeout(()=>copyMsg?.classList.add('hidden'), 1600); } catch(e) {}
-    });
-  </script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
 </body>
 </html>
